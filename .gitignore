@@ -3,13 +3,14 @@ datasets/
 data/
 VOCdevkit/
 
-# Training results
-runs/
+# Python cache
 __pycache__/
-*.pt
-*.pth
+
+# IDE
 .DS_Store
 .idea/
 .vscode/
+
+# Virtual environments
 venv/
 env/
