@@ -1,0 +1,42 @@
+# PASCAL VOC 2007 Dataset Configuration for YOLOv8
+# 根据项目要求，将原VOC的"sofa"类别替换为自定义类别"custom"
+
+# Dataset paths
+path: ../data/VOC2007_YOLO  # dataset root dir
+train: images/train  # train images (relative to 'path')
+val: images/val  # val images (relative to 'path')
+test: images/test  # test images (optional)
+
+# Classes (20 classes, 'sofa' replaced with 'custom')
+# Original VOC classes: aeroplane, bicycle, bird, boat, bottle, bus, car, cat, 
+#                       chair, cow, diningtable, dog, horse, motorbike, person, 
+#                       pottedplant, sheep, sofa, train, tvmonitor
+names:
+  0: aeroplane
+  1: bicycle
+  2: bird
+  3: boat
+  4: bottle
+  5: bus
+  6: car
+  7: cat
+  8: chair
+  9: cow
+  10: diningtable
+  11: dog
+  12: horse
+  13: motorbike
+  14: person
+  15: pottedplant
+  16: sheep
+  17: custom  # 替换原来的sofa类别
+  18: train
+  19: tvmonitor
+
+# Number of classes
+nc: 20
+
+# Download script (optional)
+download: |
+  from scripts.download_voc import download_voc2007
+  download_voc2007('../data')

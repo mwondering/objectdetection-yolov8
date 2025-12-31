@@ -1,0 +1,15 @@
+# Datasets
+datasets/
+data/
+VOCdevkit/
+
+# Training results
+runs/
+__pycache__/
+*.pt
+*.pth
+.DS_Store
+.idea/
+.vscode/
+venv/
+env/
