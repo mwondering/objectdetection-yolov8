@@ -19,15 +19,20 @@ python VOC_replace_coco.py \
     --coco-class orange
 ```
 
+After creating the mixed dataset, update `config/newdataset.yaml` with your specific paths and class names.
+
 ## Quick Start
 
 ```bash
 # Standard training
 python train.py
 
-# Enhanced training (two-stage)
+# Enhanced training (two-stage) - VOC 2007
 python train_enhanced.py --model yolov8n.pt --data ./config/voc2007.yaml
 
+# Enhanced training (two-stage) - Mixed dataset
+python train_enhanced.py --model yolov8n.pt --data ./config/newdataset.yaml
+
 # Evaluation
-python evaluate.py --model runs/train/*/weights/best.pt --data ./config/voc2007.yaml
+python evaluate.py --model runs/train/*/weights/best.pt --data ./config/newdataset.yaml
 ```
